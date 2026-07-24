@@ -1,0 +1,10 @@
+[Icon Theme]
+Name=GuaCursor
+Comment=GuaCursor - a 64px Linux XCursor theme template
+Inherits=Adwaita
+Directories=cursors
+
+[X-Cursor]
+Name=GuaCursor
+Comment=Production-ready XCursor theme scaffold
+

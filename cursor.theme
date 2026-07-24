@@ -1,0 +1,8 @@
+[Icon Theme]
+Name=GuaCursor
+Comment=GuaCursor cursor theme
+Inherits=Adwaita
+
+[XCursor]
+Size=64
+
